@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Firebase Simples</title>
+  <!-- Importa os SDKs Firebase no modo compat -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+</head>
+<body>
+
+  <h1>Firebase Config Compatível</h1>
+
+  <script>
+    // Configuração Firebase
+    const firebaseConfig = {
+      apiKey: "AIzaSyD2TPmpJWJ5Z9R8Y2kFCwByPA5FYATIgrM",
+      authDomain: "feedback-savegames.firebaseapp.com",
+      databaseURL: "https://feedback-savegames-default-rtdb.firebaseio.com",
+      projectId: "feedback-savegames",
+      storageBucket: "feedback-savegames.firebasestorage.app",
+      messagingSenderId: "386528163468",
+      appId: "1:386528163468:web:6ee11f1d0c5e0d5c20eda9"
+    };
+
+    // Inicializa o Firebase
+    firebase.initializeApp(firebaseConfig);
+
+    // Usa o Realtime Database
+    const database = firebase.database();
+
+    console.log("Firebase inicializado com sucesso!", firebase.app().name);
+  </script>
+
+</body>
+</html>
